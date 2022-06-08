@@ -131,7 +131,10 @@ Star Wars Clone Wars:
 
 Vietnam:
 
- SOGPF DLC - https://store.steampowered.com/app/1227700/Arma_3_Creator_DLC_SOG_Prairie_Fire/ - https://steamcommunity.com/sharedfiles/filedetails/?id=2633537792
+ SOGPF DLC - https://store.steampowered.com/app/1227700/Arma_3_Creator_DLC_SOG_Prairie_Fire/ 
+ Ace Compat - https://steamcommunity.com/sharedfiles/filedetails/?id=2633537792
+
+ SOGPF Also works with the creator mod (Map doesn't work unless you buy the dlc) - https://steamcommunity.com/sharedfiles/filedetails/?id=2633537792
 
     Unsung Redux:
            Unsung Redux - https://steamcommunity.com/sharedfiles/filedetails/?id=2554978758
