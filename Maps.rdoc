@@ -1,0 +1,73 @@
+Vanilla/Free DLC:
+ Altis
+ Malden - https://store.steampowered.com/app/639600/Arma_3_Malden/
+
+Apex DLC: https://store.steampowered.com/app/395180/Arma_3_Apex/
+ Tanoa
+
+Contact DLC: https://store.steampowered.com/app/1021790/Arma_3_Contact/
+ Livonia (Enoch)
+
+Global Mobilisation DLC: https://store.steampowered.com/app/1042220/Arma_3_Creator_DLC_Global_Mobilization__Cold_War_Germany/
+ Weferlingen
+
+SOGPF DLC: https://store.steampowered.com/app/1227700/Arma_3_Creator_DLC_SOG_Prairie_Fire/
+ Cam Lao Nam
+ Khe Sanh
+
+Anizay:
+ Requires:
+   CUP Terrains Core - https://steamcommunity.com/sharedfiles/filedetails/?id=583544987
+   Anizay - https://steamcommunity.com/sharedfiles/filedetails/?id=1537973181
+
+Chernarus 2020:
+ Requires:
+   CUP Maps 2.0 - https://steamcommunity.com/sharedfiles/filedetails/?id=1981964169
+
+CUP Maps: 
+ Requires:  
+     CUP Terrains Core - https://steamcommunity.com/sharedfiles/filedetails/?id=583544987
+     CUP Terrains Maps - https://steamcommunity.com/sharedfiles/filedetails/?id=583544987
+    
+    Includes:
+     Chernarus Winter
+     Sahrani
+     Takistan
+
+Isla Abramia:
+ Requires:
+     CUP Terrains Core - https://steamcommunity.com/sharedfiles/filedetails/?id=583544987
+     Isla Abramia - https://steamcommunity.com/sharedfiles/filedetails/?id=648775794
+
+Kunduz:
+ Requires:
+     Kunduz - https://steamcommunity.com/sharedfiles/filedetails/?id=421620913
+
+Napf:
+ Requires:
+     CUP Terrains Core - https://steamcommunity.com/sharedfiles/filedetails/?id=583544987
+     Napf - https://steamcommunity.com/workshop/filedetails/?id=1425442364
+
+Panthera:
+ Requires:
+     CUP Terrains Core - https://steamcommunity.com/sharedfiles/filedetails/?id=583544987
+     Panthera - https://steamcommunity.com/sharedfiles/filedetails/?id=708278910&searchtext=panthera
+
+Prei Khmaoch Luong
+ Requires:
+     RHSPKL - https://steamcommunity.com/sharedfiles/filedetails/?id=1978754337
+
+Taviana:
+ Requires:
+     CUP Terrains Core - https://steamcommunity.com/sharedfiles/filedetails/?id=583544987
+     CUP Terrains Maps - https://steamcommunity.com/sharedfiles/filedetails/?id=583544987
+     Taviana - https://steamcommunity.com/workshop/filedetails/?id=2685792134
+
+Vidda:
+ Requires:
+     Vidda - https://steamcommunity.com/workshop/filedetails/?id=1282716647
+
+Virolahti 
+ Requires:
+     CUP Terrains Core - https://steamcommunity.com/workshop/filedetails/?id=583496184
+     Virolahti - https://steamcommunity.com/sharedfiles/filedetails/?id=1926513010
