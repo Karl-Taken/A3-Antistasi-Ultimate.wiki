@@ -22,6 +22,7 @@ Anizay:
 
 Chernarus 2020:
  Requires:
+   CUP Terrains Core - https://steamcommunity.com/sharedfiles/filedetails/?id=583544987
    CUP Maps 2.0 - https://steamcommunity.com/sharedfiles/filedetails/?id=1981964169
 
 CUP Maps: 
