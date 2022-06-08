@@ -1,7 +1,7 @@
 Indented modsets require the modset they are contained within. 
 Global Mob + 3CBF is the exception, Glob Mob AAF is not required for that.
 
-Ace Compat requirements added after each mod. Only use if you want to use ACE
+Ace Compat requirements added after each mod. ONLY USE IF YOU WANT TO USE ACE
 
 
 Format:
