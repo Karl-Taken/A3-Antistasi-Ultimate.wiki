@@ -55,6 +55,8 @@ CUP:
 
  CUP Vehicles - https://steamcommunity.com/sharedfiles/filedetails/?id=541888371 - https://steamcommunity.com/sharedfiles/filedetails/?id=621650475
 
+Loading these mods along with CUP will make it the default faction for occupiers:
+
      Sweden:
 
            Swedish Forces Pack - https://steamcommunity.com/sharedfiles/filedetails/?id=826911897 - https://steamcommunity.com/sharedfiles/filedetails/?id=2282227267
