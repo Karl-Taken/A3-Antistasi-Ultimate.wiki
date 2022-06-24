@@ -45,7 +45,7 @@ Aegis:
 
 
 
-CUP:
+CUP (Factions used select via Parameters):
 
  CBA_A3 - https://steamcommunity.com/workshop/filedetails/?id=450814997
 
