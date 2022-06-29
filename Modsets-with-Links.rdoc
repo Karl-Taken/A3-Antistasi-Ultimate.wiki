@@ -58,11 +58,13 @@ CUP (Factions used select via Parameters):
 Loading these mods along with CUP will make it the default faction for occupiers:
 
      Sweden:
-
            Swedish Forces Pack - https://steamcommunity.com/sharedfiles/filedetails/?id=826911897 - https://steamcommunity.com/sharedfiles/filedetails/?id=2282227267
 
      Germany:
            Bundeswehr Mod - https://steamcommunity.com/sharedfiles/filedetails/?id=1200127537
+
+     Spain:
+           FFAA Mod - https://steamcommunity.com/sharedfiles/filedetails/?id=820994401
 
 Global Mobilisation:
 
