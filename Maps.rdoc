@@ -46,6 +46,7 @@ Kunduz:
 
 Lingor:
  Requires:
+     CUP Terrains Core - https://steamcommunity.com/sharedfiles/filedetails/?id=583544987
      Lingor/Dingor Island - https://steamcommunity.com/sharedfiles/filedetails/?id=718649903
 
 Napf:
