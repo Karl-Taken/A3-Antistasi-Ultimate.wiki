@@ -49,6 +49,11 @@ Lingor:
      CUP Terrains Core - https://steamcommunity.com/sharedfiles/filedetails/?id=583544987
      Lingor/Dingor Island - https://steamcommunity.com/sharedfiles/filedetails/?id=718649903
 
+Madrigal:
+ Requires:
+    CBA_A3 - https://steamcommunity.com/workshop/filedetails/?id=450814997
+    Operation Trebuchet - https://steamcommunity.com/sharedfiles/filedetails/?id=769440155
+
 Napf:
  Requires:
      CUP Terrains Core - https://steamcommunity.com/sharedfiles/filedetails/?id=583544987
