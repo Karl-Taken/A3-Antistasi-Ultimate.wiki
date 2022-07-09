@@ -55,36 +55,43 @@ CUP (Factions used select via Parameters):
 
  CUP Vehicles - https://steamcommunity.com/sharedfiles/filedetails/?id=541888371 - https://steamcommunity.com/sharedfiles/filedetails/?id=621650475
 
-Loading these mods along with CUP will make it the default faction for occupiers:
-
-     Sweden:
-           Swedish Forces Pack - https://steamcommunity.com/sharedfiles/filedetails/?id=826911897 - https://steamcommunity.com/sharedfiles/filedetails/?id=2282227267
+Loading one of these mods along with CUP will replace the Government Faction:
 
      Germany:
            Bundeswehr Mod - https://steamcommunity.com/sharedfiles/filedetails/?id=1200127537
 
+     Italy:
+          Pedagne Mod - https://steamcommunity.com/sharedfiles/filedetails/?id=853934161 - https://steamcommunity.com/sharedfiles/filedetails/?id=2319329140
+
      Spain:
            FFAA Mod - https://steamcommunity.com/sharedfiles/filedetails/?id=820994401
 
-Global Mobilisation:
+     Sweden:
+           Swedish Forces Pack - https://steamcommunity.com/sharedfiles/filedetails/?id=826911897 - https://steamcommunity.com/sharedfiles/filedetails/?id=2282227267
+
+
+Global Mobilisation AAF:
 
  GlobMob DLC - https://store.steampowered.com/app/1042220/Arma_3_Creator_DLC_Global_Mobilization__Cold_War_Germany/ - https://steamcommunity.com/sharedfiles/filedetails/?id=2633534991
 
- GlobMob AAF - https://steamcommunity.com/sharedfiles/filedetails/?id=1816026173&searchtext=global+mob+aaf
+ GlobMob AAF - https://steamcommunity.com/sharedfiles/filedetails/?id=1816026173
 
-    3CBF+GM:
 
-           CBA_A3 - https://steamcommunity.com/workshop/filedetails/?id=450814997
+Global Mobilisation with 3CBF:
 
-           RHSUSAF - https://steamcommunity.com/workshop/filedetails/?id=843577117 - https://steamcommunity.com/sharedfiles/filedetails/?id=773125288
+ GlobMob DLC - https://store.steampowered.com/app/1042220/Arma_3_Creator_DLC_Global_Mobilization__Cold_War_Germany/ - https://steamcommunity.com/sharedfiles/filedetails/?id=2633534991
 
-           RHSAFRF - https://steamcommunity.com/workshop/filedetails/?id=843425103 - https://steamcommunity.com/sharedfiles/filedetails/?id=773131200
+ CBA_A3 - https://steamcommunity.com/workshop/filedetails/?id=450814997
 
-           RHSGREF - https://steamcommunity.com/workshop/filedetails/?id=843593391 - https://steamcommunity.com/sharedfiles/filedetails/?id=884966711
+ RHSUSAF - https://steamcommunity.com/workshop/filedetails/?id=843577117 - https://steamcommunity.com/sharedfiles/filedetails/?id=773125288
 
-           RHSSAF - https://steamcommunity.com/workshop/filedetails/?id=843632231 - https://steamcommunity.com/sharedfiles/filedetails/?id=2174495332
+ RHSAFRF - https://steamcommunity.com/workshop/filedetails/?id=843425103 - https://steamcommunity.com/sharedfiles/filedetails/?id=773131200
 
-           3CB Factions - https://steamcommunity.com/sharedfiles/filedetails/?id=1673456286
+ RHSGREF - https://steamcommunity.com/workshop/filedetails/?id=843593391 - https://steamcommunity.com/sharedfiles/filedetails/?id=884966711
+
+ RHSSAF - https://steamcommunity.com/workshop/filedetails/?id=843632231 - https://steamcommunity.com/sharedfiles/filedetails/?id=2174495332
+
+ 3CB Factions - https://steamcommunity.com/sharedfiles/filedetails/?id=1673456286
 
 
 Halo:
@@ -118,7 +125,7 @@ Star Wars Clone Wars:
 
  CBA_A3 - https://steamcommunity.com/workshop/filedetails/?id=450814997
 
- Antistasi Clone Wars Custom - https://steamcommunity.com/workshop/filedetails/?id=2596570203
+ Antistasi Custom Assets - https://steamcommunity.com/workshop/filedetails/?id=2596570203
 
  Just Like the Simulations - https://steamcommunity.com/workshop/filedetails/?id=1940589429
 
@@ -128,7 +135,8 @@ Star Wars Clone Wars:
 
  Kobra Main - https://steamcommunity.com/workshop/filedetails/?id=1393068220
 
- ace - https://steamcommunity.com/sharedfiles/filedetails/?id=463939057&searchtext=ace
+ ace - https://steamcommunity.com/sharedfiles/filedetails/?id=463939057
+
 
 Vietnam:
 
@@ -137,7 +145,7 @@ Vietnam:
 
  SOGPF Also works with the creator mod (Map doesn't work unless you buy the dlc) - https://steamcommunity.com/sharedfiles/filedetails/?id=2633537792
 
-    Unsung Redux:
+    Unsung Redux (optional):
            Unsung Redux - https://steamcommunity.com/sharedfiles/filedetails/?id=2554978758
 
 
