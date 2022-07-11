@@ -54,19 +54,23 @@ Madrigal:
     CBA_A3 - https://steamcommunity.com/workshop/filedetails/?id=450814997
     Operation Trebuchet - https://steamcommunity.com/sharedfiles/filedetails/?id=769440155
 
-Napf:
+Napf & Napf Winter:
  Requires:
      CUP Terrains Core - https://steamcommunity.com/sharedfiles/filedetails/?id=583544987
      Napf - https://steamcommunity.com/workshop/filedetails/?id=1425442364
 
-Panthera:
+Panthera & Winthera:
  Requires:
      CUP Terrains Core - https://steamcommunity.com/sharedfiles/filedetails/?id=583544987
-     Panthera - https://steamcommunity.com/sharedfiles/filedetails/?id=708278910&searchtext=panthera
+     Panthera - https://steamcommunity.com/sharedfiles/filedetails/?id=708278910
 
-Prei Khmaoch Luong
+Prei Khmaoch Luong:
  Requires:
      RHSPKL - https://steamcommunity.com/sharedfiles/filedetails/?id=1978754337
+
+Saint Kapaulio:
+     CUP Terrains Core - https://steamcommunity.com/sharedfiles/filedetails/?id=583544987
+     Saint Kapaulio - https://steamcommunity.com/sharedfiles/filedetails/?id=939686262
 
 Taviana:
  Requires:
@@ -78,7 +82,7 @@ Vidda:
  Requires:
      Vidda - https://steamcommunity.com/workshop/filedetails/?id=1282716647
 
-Virolahti 
+Virolahti: 
  Requires:
      CUP Terrains Core - https://steamcommunity.com/workshop/filedetails/?id=583496184
      Virolahti - https://steamcommunity.com/sharedfiles/filedetails/?id=1926513010
